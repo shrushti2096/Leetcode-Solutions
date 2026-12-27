@@ -57,9 +57,9 @@ Explanation: You need to reduce multiple spaces between two words to a single sp
 ## Solution
 
 **Language:** Java  
-**Runtime:** 6 ms (beats 83.69%)  
-**Memory:** 44 MB (beats 47.76%)  
-**Submitted:** 2026-12-27T07:28:43.450Z  
+**Runtime:** 8 ms (beats 42.68%)  
+**Memory:** 44.2 MB (beats 29.83%)  
+**Submitted:** 2026-12-27T09:30:58.259Z  
 
 ```java
 class Solution {
